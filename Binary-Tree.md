@@ -37,7 +37,7 @@ node3  node2
 
 此时nlast在node3上,
 再从queue弹出node2,并打印
-把node2的孩子node4放入queue中,令nlast=node4,弹出节点3,并打印.
+把node2的孩子node4放入queue中,令nlast=node4,弹出节点3,并打印.  
 ![](https://github.com/lovemoganna/photomarkdown/blob/master/3.png)  
 
 把node3的孩子依次放入queue,放入node5时,nlast=node5,放入node6时,nlast=node6,
