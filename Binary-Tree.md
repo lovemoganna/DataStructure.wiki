@@ -1,7 +1,7 @@
 Binary Tree
 ***
 Binary tree layer by layer traversal<br>
-二叉树按层遍历
+[百度](www.baidu.com)
 ![二叉树的最初形态](https://github.com/lovemoganna/photomarkdown/blob/master/20171204214405.png?raw=true)
 
 针对二叉树的宽度优先遍历(Width first traversal)<br>
