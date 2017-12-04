@@ -28,7 +28,7 @@ last用来换行
 将节点1放入队列中,弹出节点1并打印完毕  
 此时把节点1的孩子依次放入queue中.  
 令nlast=node2  
-nalast=node3  
+nalast=node3 <br>
 node3  node2  
 ----------->  
 此时发现弹出的node1与last相等,此时换行.  
