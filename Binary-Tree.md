@@ -29,6 +29,7 @@ last用来换行
 此时把节点1的孩子依次放入queue中.  
 令nlast=node2  
 nalast=node3 <br>
+意思就是谁进入队列,nlast就记录谁.
 node3  node2  
 ----------->  
 此时发现弹出的node1与last相等,此时换行.  
