@@ -1,10 +1,10 @@
-Binary Tree
+# Binary Tree
 ***
 Binary tree layer by layer traversal<br>
-[百度](www.baidu.com)
+
 ![二叉树的最初形态](https://github.com/lovemoganna/photomarkdown/blob/master/20171204214405.png?raw=true)
 
-针对二叉树的宽度优先遍历(Width first traversal)  
+## 针对二叉树的宽度优先遍历(Width first traversal)  
 现在的二叉树
 
 * 需要打印成
