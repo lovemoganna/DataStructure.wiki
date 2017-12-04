@@ -18,8 +18,8 @@ last:表示正在打印的当前行的最右节点.
 nlast:表示下一行的最右节点.
 
 last用来换行  
-**nlast记录着刚进入队列的节点**,目前的下一层的最右节点
-我们需要用队列来解决这个问题  
+**nlast记录着刚进入队列的节点**,目前的下一层的最右节点<br>
+我们需要用队列来解决这个问题<br>
 ![队列](https://github.com/lovemoganna/photomarkdown/blob/master/20171204215910.png)  
 
 `它的解决步骤是:`
